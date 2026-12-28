@@ -8,6 +8,10 @@ Análise de corridas de táxi em Chicago: empresas com mais viagens, bairros de 
 - **Flash Cab** lidera com 19.558 corridas em 15 e 16 de novembro de 2017.
 - **Loop** e **River North** são os principais destinos.
 
+## Coleta e consultas
+- `coleta_clima.py`: coleta dos dados de clima em uma página da web, com BeautifulSoup.
+- `consultas.sql`: consultas com `JOIN`, `CASE` e agregações.
+
 ## Dados
 
 | Arquivo | Conteúdo |
