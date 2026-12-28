@@ -45,6 +45,10 @@ Há evidência de que a duração média das corridas entre o Loop e o O'Hare mu
 - O resultado mostra uma associação: outros fatores, como o trânsito por horário, não foram controlados.
 - "Clima ruim" é uma categoria dos dados e pode incluir mais do que chuva.
 
+## Próximos passos
+
+Ampliar o período para vários meses e comparar corridas do mesmo horário, para separar o efeito do clima do efeito do trânsito.
+
 ## Tecnologias
 
 Python · Pandas · SciPy · Seaborn · Matplotlib · Jupyter Notebook
@@ -53,8 +57,10 @@ Python · Pandas · SciPy · Seaborn · Matplotlib · Jupyter Notebook
 
 ```bash
 pip install -r requirements.txt
-jupyter notebook analise_corridas.ipynb
+jupyter notebook analise_taxis_chicago.ipynb
 ```
+
+Execute os comandos na pasta raiz do repositório, onde também devem ficar os arquivos `project_sql_result_*.csv`.
 
 ## Autor
 
